@@ -27,7 +27,7 @@ Você precisará de um navegador web moderno (como Google Chrome, Mozilla Firefo
 
 1. **Clone o repositório:**
    ```bash
-   git clone COLOCAR O LINK DO REPOSITORIO AQUI 
+   git clone https://github.com/LucasFerreiraProgramador/Code-Coffee-Landing-Page-Responsiva
    ```
 2. **Navegue até o diretório do projeto:**
    ```bash
@@ -54,6 +54,6 @@ Este projeto está licenciado sob a licença MIT. Veja o arquivo `LICENSE` para 
 
 Lucas Ferreira - [https://www.linkedin.com/in/lucasferreira-dev-front-end/](https://www.linkedin.com/in/lucasferreira-dev-front-end/)
 
-Link do Projeto: <br>
-Deploy: 
+Link do Projeto: [https://github.com/LucasFerreiraProgramador/Code-Coffee-Landing-Page-Responsiva](https://github.com/LucasFerreiraProgramador/Code-Coffee-Landing-Page-Responsiva) <br>
+Deploy: [https://lucasferreiraprogramador.github.io/Code-Coffee-Landing-Page-Responsiva/](https://lucasferreiraprogramador.github.io/Code-Coffee-Landing-Page-Responsiva/)
 
