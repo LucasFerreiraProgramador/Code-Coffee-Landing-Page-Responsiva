@@ -52,8 +52,8 @@ Este projeto está licenciado sob a licença MIT. Veja o arquivo `LICENSE` para 
 
 ## 📧 Contato
 
-Lucas Ferreira - [https://www.linkedin.com/in/lucasferreira-dev-front-end/](https://www.linkedin.com/in/lucasferreira-dev-front-end/)
-
+- [Lucas Ferreira](https://lucas.ferreiradev.com/)
+- [LinkedIn](https://www.linkedin.com/in/lucasferreira-dev-front-end/)
 Link do Projeto: [https://github.com/LucasFerreiraProgramador/Code-Coffee-Landing-Page-Responsiva](https://github.com/LucasFerreiraProgramador/Code-Coffee-Landing-Page-Responsiva) <br>
 Deploy: [https://lucasferreiraprogramador.github.io/Code-Coffee-Landing-Page-Responsiva/](https://lucasferreiraprogramador.github.io/Code-Coffee-Landing-Page-Responsiva/)
 
